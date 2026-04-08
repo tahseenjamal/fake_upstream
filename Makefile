@@ -9,7 +9,7 @@ CFLAGS = -O2 -Wall
 LDFLAGS = -lsctp
 
 TARGET = fake_upstream
-SRC = main.c
+SRC = fake_upstream.c
 
 all: $(TARGET)
 
